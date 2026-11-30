@@ -1,5 +1,8 @@
 command_id: 7E4.7EC.22485C
 test_cases:
 - expected_values:
+    LIGHTNING_BAT_CAP: 398.4
+  response: 7EC0562485C0F90
+- expected_values:
     LIGHTNING_BAT_CAP: 401.9
   response: 7EC0562485C0FB3

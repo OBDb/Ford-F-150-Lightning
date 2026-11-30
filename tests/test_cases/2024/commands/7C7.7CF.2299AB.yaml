@@ -7,5 +7,5 @@ test_cases:
     LIGHTNING_AC_COMP_A: 3.90027
   response: 7CF056299AB04FE
 - expected_values:
-    LIGHTNING_AC_COMP_A: 5.70086
-  response: 7CF056299AB074C
+    LIGHTNING_AC_COMP_A: 10.00092
+  response: 7CF056299AB0CCD
