@@ -19,6 +19,9 @@ test_cases:
     LIGHTNING_12V_SOC: 78
   response: 72E046240284E
 - expected_values:
+    LIGHTNING_12V_SOC: 80
+  response: '72E0462402850'
+- expected_values:
     LIGHTNING_12V_SOC: 98
   response: '72E0462402862'
 - expected_values:

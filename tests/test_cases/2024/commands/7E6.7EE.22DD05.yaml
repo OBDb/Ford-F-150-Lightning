@@ -1,6 +1,12 @@
 command_id: 7E6.7EE.22DD05
 test_cases:
 - expected_values:
+    LIGHTNING_OUTSIDE_T: 39.2
+  response: 7EE0462DD052C
+- expected_values:
+    LIGHTNING_OUTSIDE_T: 41
+  response: 7EE0462DD052D
+- expected_values:
     LIGHTNING_OUTSIDE_T: 66.2
   response: 7EE0462DD053B
 - expected_values:

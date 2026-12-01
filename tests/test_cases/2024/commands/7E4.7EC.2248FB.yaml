@@ -1,6 +1,15 @@
 command_id: 7E4.7EC.2248FB
 test_cases:
 - expected_values:
+    LIGHTNING_HVBAT_CHG_PWR_LIM: 193
+  response: 7EC056248FB078A
+- expected_values:
+    LIGHTNING_HVBAT_CHG_PWR_LIM: 193.8
+  response: 7EC056248FB0792
+- expected_values:
+    LIGHTNING_HVBAT_CHG_PWR_LIM: 194.1
+  response: 7EC056248FB0795
+- expected_values:
     LIGHTNING_HVBAT_CHG_PWR_LIM: 197.5
   response: 7EC056248FB07B7
 - expected_values:

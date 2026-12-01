@@ -4,8 +4,8 @@ test_cases:
     LIGHTNING_PRI_MOTOR_INV_V: 10.7
   response: 7EE0562481D006B
 - expected_values:
+    LIGHTNING_PRI_MOTOR_INV_V: 356.3
+  response: 7EE0562481D0DEB
+- expected_values:
     LIGHTNING_PRI_MOTOR_INV_V: 359.4
   response: 7EE0562481D0E0A
-- expected_values:
-    LIGHTNING_PRI_MOTOR_INV_V: 372.8
-  response: 7EE0562481D0E90

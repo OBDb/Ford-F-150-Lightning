@@ -1,6 +1,12 @@
 command_id: 7E2.7EA.22D117
 test_cases:
 - expected_values:
+    LIGHTNING_HIGH_V_AC_CHARGER_T: 42.8
+  response: 7EA0462D1172E
+- expected_values:
+    LIGHTNING_HIGH_V_AC_CHARGER_T: 48.2
+  response: 7EA0462D11731
+- expected_values:
     LIGHTNING_HIGH_V_AC_CHARGER_T: 68
   response: 7EA0462D1173C
 - expected_values:
