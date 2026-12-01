@@ -4,5 +4,5 @@ test_cases:
     LIGHTNING_DCDC_LV_A: 0
   response: '74E0462483600'
 - expected_values:
-    LIGHTNING_DCDC_LV_A: 51
-  response: '74E0462483633'
+    LIGHTNING_DCDC_LV_A: 62
+  response: 74E046248363E

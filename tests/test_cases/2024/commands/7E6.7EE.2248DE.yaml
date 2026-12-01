@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LIGHTNING_COOLANT_HTR_PWR: 0
   response: 7EE056248DE0000
+- expected_values:
+    LIGHTNING_COOLANT_HTR_PWR: 6.656
+  response: 7EE056248DE1A00

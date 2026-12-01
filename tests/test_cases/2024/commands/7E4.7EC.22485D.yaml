@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     LIGHTNING_BAT_PACK_LIFETIME: 56980
   response: 7EC0562485D1642
+- expected_values:
+    LIGHTNING_BAT_PACK_LIFETIME: 57020
+  response: 7EC0562485D1646
+- expected_values:
+    LIGHTNING_BAT_PACK_LIFETIME: 57030
+  response: 7EC0562485D1647
+- expected_values:
+    LIGHTNING_BAT_PACK_LIFETIME: 57040
+  response: 7EC0562485D1648

@@ -1,8 +1,8 @@
 command_id: 7E4.7EC.224840
 test_cases:
 - expected_values:
-    LIGHTNING_HVBAT_MIN_MOD_V: 3.778
-  response: 7EC056248400EC2
+    LIGHTNING_HVBAT_MIN_MOD_V: 3.645
+  response: 7EC056248400E3D
 - expected_values:
     LIGHTNING_HVBAT_MIN_MOD_V: 3.836
   response: 7EC056248400EFC

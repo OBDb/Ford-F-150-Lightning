@@ -4,5 +4,5 @@ test_cases:
     LIGHTNING_VEH_BAT_B_V: 12.25
   response: 72E046241E87D
 - expected_values:
-    LIGHTNING_VEH_BAT_B_V: 14.45
-  response: 72E046241E8A9
+    LIGHTNING_VEH_BAT_B_V: 15.1
+  response: 72E046241E8B6
