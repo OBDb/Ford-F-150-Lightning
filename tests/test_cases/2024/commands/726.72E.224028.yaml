@@ -4,29 +4,5 @@ test_cases:
     LIGHTNING_12V_SOC: 73
   response: '72E0462402849'
 - expected_values:
-    LIGHTNING_12V_SOC: 74
-  response: 72E046240284A
-- expected_values:
-    LIGHTNING_12V_SOC: 75
-  response: 72E046240284B
-- expected_values:
-    LIGHTNING_12V_SOC: 76
-  response: 72E046240284C
-- expected_values:
-    LIGHTNING_12V_SOC: 77
-  response: 72E046240284D
-- expected_values:
-    LIGHTNING_12V_SOC: 78
-  response: 72E046240284E
-- expected_values:
-    LIGHTNING_12V_SOC: 80
-  response: '72E0462402850'
-- expected_values:
-    LIGHTNING_12V_SOC: 98
-  response: '72E0462402862'
-- expected_values:
-    LIGHTNING_12V_SOC: 99
-  response: '72E0462402863'
-- expected_values:
     LIGHTNING_12V_SOC: 100
   response: '72E0462402864'

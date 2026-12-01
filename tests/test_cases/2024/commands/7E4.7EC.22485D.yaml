@@ -1,6 +1,9 @@
 command_id: 7E4.7EC.22485D
 test_cases:
 - expected_values:
+    LIGHTNING_BAT_PACK_LIFETIME: 42570
+  response: 7EC0562485D10A1
+- expected_values:
     LIGHTNING_BAT_PACK_LIFETIME: 48910
   response: 7EC0562485D131B
 - expected_values:

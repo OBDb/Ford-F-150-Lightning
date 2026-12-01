@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LIGHTNING_BAT_CAP: 401.9
   response: 7EC0562485C0FB3
+- expected_values:
+    LIGHTNING_BAT_CAP: 406.9
+  response: 7EC0562485C0FE5
