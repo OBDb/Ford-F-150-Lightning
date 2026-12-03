@@ -7,6 +7,9 @@ test_cases:
     LIGHTNING_HVBAT_COOLANT_INLET_T: 13
   response: 7EC046248463F
 - expected_values:
+    LIGHTNING_HVBAT_COOLANT_INLET_T: 18
+  response: 7EC0462484644
+- expected_values:
     LIGHTNING_HVBAT_COOLANT_INLET_T: 19
   response: 7EC0462484645
 - expected_values:
