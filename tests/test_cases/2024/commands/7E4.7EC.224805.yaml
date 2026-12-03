@@ -11,4 +11,4 @@ test_cases:
   response: 7EC056248059001
 - expected_values:
     LIGHTNING_CONTACTOR_V_POS: 300
-  response: 7EC056248059104
+  response: 7EC056248059317

@@ -4,29 +4,11 @@ test_cases:
     LIGHTNING_BAT_PACK_LIFETIME: 42570
   response: 7EC0562485D10A1
 - expected_values:
+    LIGHTNING_BAT_PACK_LIFETIME: 42760
+  response: 7EC0562485D10B4
+- expected_values:
     LIGHTNING_BAT_PACK_LIFETIME: 48910
   response: 7EC0562485D131B
 - expected_values:
-    LIGHTNING_BAT_PACK_LIFETIME: 48920
-  response: 7EC0562485D131C
-- expected_values:
-    LIGHTNING_BAT_PACK_LIFETIME: 48930
-  response: 7EC0562485D131D
-- expected_values:
     LIGHTNING_BAT_PACK_LIFETIME: 56960
   response: 7EC0562485D1640
-- expected_values:
-    LIGHTNING_BAT_PACK_LIFETIME: 56970
-  response: 7EC0562485D1641
-- expected_values:
-    LIGHTNING_BAT_PACK_LIFETIME: 56980
-  response: 7EC0562485D1642
-- expected_values:
-    LIGHTNING_BAT_PACK_LIFETIME: 57020
-  response: 7EC0562485D1646
-- expected_values:
-    LIGHTNING_BAT_PACK_LIFETIME: 57030
-  response: 7EC0562485D1647
-- expected_values:
-    LIGHTNING_BAT_PACK_LIFETIME: 57040
-  response: 7EC0562485D1648

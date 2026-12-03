@@ -10,5 +10,5 @@ test_cases:
     LIGHTNING_CHG_OUT_V: 371.15
   response: 7EA0562484A90FB
 - expected_values:
-    LIGHTNING_CHG_OUT_V: 371.36
-  response: 7EA0562484A9110
+    LIGHTNING_CHG_OUT_V: 375.96
+  response: 7EA0562484A92DC

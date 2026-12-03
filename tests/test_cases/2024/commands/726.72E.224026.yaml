@@ -4,5 +4,8 @@ test_cases:
     LIGHTNING_NORM_CUM_DCHG_BAT_OFF: 11.6
   response: '72E056240260074'
 - expected_values:
+    LIGHTNING_NORM_CUM_DCHG_BAT_OFF: 76.8
+  response: '72E056240260300'
+- expected_values:
     LIGHTNING_NORM_CUM_DCHG_BAT_OFF: 131
   response: 72E05624026051E

@@ -4,5 +4,8 @@ test_cases:
     LIGHTNING_NORM_CUM_CHG_IGN_ON: 37.7
   response: 72E0562401E0179
 - expected_values:
+    LIGHTNING_NORM_CUM_CHG_IGN_ON: 103.1
+  response: 72E0562401E0407
+- expected_values:
     LIGHTNING_NORM_CUM_CHG_IGN_ON: 155.6
   response: 72E0562401E0614

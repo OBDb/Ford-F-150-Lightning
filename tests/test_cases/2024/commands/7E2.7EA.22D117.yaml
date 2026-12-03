@@ -7,6 +7,9 @@ test_cases:
     LIGHTNING_HIGH_V_AC_CHARGER_T: 48.2
   response: 7EA0462D11731
 - expected_values:
+    LIGHTNING_HIGH_V_AC_CHARGER_T: 60.8
+  response: 7EA0462D11738
+- expected_values:
     LIGHTNING_HIGH_V_AC_CHARGER_T: 68
   response: 7EA0462D1173C
 - expected_values:
