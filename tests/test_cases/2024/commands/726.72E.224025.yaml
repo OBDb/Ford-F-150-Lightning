@@ -13,5 +13,8 @@ test_cases:
     LIGHTNING_BAT_QUIESCENT: 50
   response: '72E056240250834'
 - expected_values:
+    LIGHTNING_BAT_QUIESCENT: 60
+  response: '72E056240250848'
+- expected_values:
     LIGHTNING_BAT_QUIESCENT: 93
   response: 72E05624025088A

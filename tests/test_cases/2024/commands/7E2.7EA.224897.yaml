@@ -10,6 +10,9 @@ test_cases:
     LIGHTNING_DC_CHG_COUPLER_T1: 10
   response: 7EA0462489732
 - expected_values:
+    LIGHTNING_DC_CHG_COUPLER_T1: 15
+  response: 7EA0462489737
+- expected_values:
     LIGHTNING_DC_CHG_COUPLER_T1: 20
   response: 7EA046248973C
 - expected_values:

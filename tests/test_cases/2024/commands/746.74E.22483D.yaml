@@ -17,4 +17,7 @@ test_cases:
   response: 74E0562483D0190
 - expected_values:
     LIGHTNING_DCDC_ENABLED: 1
+  response: 74E0562483D0195
+- expected_values:
+    LIGHTNING_DCDC_ENABLED: 1
   response: 74E0562483D0197
