@@ -8,4 +8,4 @@ test_cases:
   response: 76805622B111FFE
 - expected_values:
     LIGHTNING_LAT_G: -1
-  response: 76805622B11FF4F
+  response: 76805622B11FF4C

@@ -7,6 +7,9 @@ test_cases:
     LIGHTNING_HVB_SOC_VARIATION: 0.203
   response: 7EC0562483E00CB
 - expected_values:
+    LIGHTNING_HVB_SOC_VARIATION: 0.249
+  response: 7EC0562483E00F9
+- expected_values:
     LIGHTNING_HVB_SOC_VARIATION: 0.293
   response: 7EC0562483E0125
 - expected_values:
