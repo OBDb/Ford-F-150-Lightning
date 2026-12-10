@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    LIGHTNING_BAT_V_7E0: 12.93
+  response: 7E80562F4423282
+- expected_values:
+    LIGHTNING_BAT_V_7E0: 12.937
+  response: 7E80562F4423289
+- expected_values:
+    LIGHTNING_BAT_V_7E0: 12.951
+  response: 7E80562F4423297
+- expected_values:
+    LIGHTNING_BAT_V_7E0: 13.411
+  response: 7E80562F4423463
+- expected_values:
+    LIGHTNING_BAT_V_7E0: 13.459
+  response: 7E80562F4423493
