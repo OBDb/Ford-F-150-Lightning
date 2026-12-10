@@ -4,8 +4,8 @@ test_cases:
     LIGHTNING_BAT_V_7E0: 12.304
   response: 7E80562F4423010
 - expected_values:
-    LIGHTNING_BAT_V_7E0: 15.137
-  response: 7E80562F4423B21
+    LIGHTNING_BAT_V_7E0: 15.116
+  response: 7E80562F4423B0C
 - expected_values:
     LIGHTNING_BAT_V_7E0: 15.267
   response: 7E80562F4423BA3

@@ -247,7 +247,7 @@
   "signals": [
     {"id": "LIGHTNING_PF_DIFF_P_FEEDBACK_V", "path": "Battery", "fmt": { "len": 16, "max": 32.01, "min": -32.01, "mul": 977, "div": 1000000, "sign": true, "unit": "volts" }, "name": "PF differential pressure feedback EGR sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0429"}, "freq": 5, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0429"}, "freq": 5, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_FUEL_T_7E0", "path": "Fuel", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Fuel temperature a"}
   ]},
@@ -283,7 +283,7 @@
   "signals": [
     {"id": "LIGHTNING_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F405"}, "freq": 5, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F405"}, "freq": 5, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_CYL_HEAD_T_7E0_2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
@@ -291,7 +291,7 @@
   "signals": [
     {"id": "LIGHTNING_RUN_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Engine run time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F442"}, "freq": 5, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F442"}, "freq": 5, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_BAT_V_7E0", "path": "Battery", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Battery voltage"}
   ]},
@@ -465,11 +465,11 @@
   "signals": [
     {"id": "LIGHTNING_AAT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "nullmax": 215, "unit": "celsius" }, "name": "Exterior temperature"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "0117"}, "freq": 0.25, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "0117"}, "freq": 0.25, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_CLT_PMP_B_CTRL_SPD_CMD", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "volts" }, "name": "Coolant pump b control speed, commanded"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "011A"}, "freq": 0.25, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "011A"}, "freq": 0.25, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_CLT_PMP_CTRL_SPD_CMD", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "volts" }, "name": "Coolant pump a control speed, commanded"}
   ]},
@@ -580,7 +580,7 @@
   "signals": [
     {"id": "LIGHTNING_HVBAT_KWH", "path": "Battery", "fmt": { "len": 16, "max": 131.07, "div": 500, "unit": "kilowattHours" }, "name": "Hv battery energy"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "484A"}, "freq": 1, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "484A"}, "freq": 1, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_CHARGER_OUTPUT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Charger output voltage"}
   ]},
@@ -596,7 +596,7 @@
         }}
     }
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "484E"}, "freq": 1, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "484E"}, "freq": 1, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_CHARGER_INPUT_POWER", "path": "Battery", "fmt": { "len": 16, "max": 327, "div": 200, "unit": "kilowatts" }, "name": "Charger input power available"}
   ]},
@@ -619,7 +619,7 @@
   "signals": [
     {"id": "LIGHTNING_CHG_OUT_A", "path": "Battery", "fmt": { "len": 16, "max": 600, "div": 100, "unit": "amps" }, "name": "HV charger output current measured"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4851"}, "freq": 1, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4851"}, "freq": 1, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_EV_SUP_EQUIPMENT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV supply equipment type detected"}
   ]},
@@ -635,15 +635,15 @@
   "signals": [
     {"id": "LIGHTNING_BAT_PACK_LIFETIME", "path": "Battery", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "ampereHours" }, "name": "Battery pack lifetime charge out, throughput"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4878"}, "freq": 1, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4878"}, "freq": 1, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_CHG_INHIBIT_REQ", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Charging inhibit - requested"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "489E"}, "freq": 1, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "489E"}, "freq": 1, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_DC_CHARGER_STAT", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "DC charger status"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "48AF"}, "freq": 1, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "48AF"}, "freq": 1, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_DC_CHG_SYSTEM_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "DC charging system contactor voltage"}
   ]},
@@ -659,7 +659,7 @@
   "signals": [
     {"id": "LIGHTNING_HVBAT_SOH", "path": "Battery", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "Hv battery state of health", "suggestedMetric": "stateOfHealth"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "F45B"}, "freq": 1, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "F45B"}, "freq": 1, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_HYBRID_BAT_PACK", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Hybrid battery pack remaining charge"}
   ]},
@@ -696,7 +696,7 @@
   "signals": [
     {"id": "LIGHTNING_PRI_MOTOR_COIL_T", "path": "Drivetrain", "fmt": { "len": 16, "max": 300, "min": -40, "sign": true, "unit": "celsius" }, "name": "Primary motor coil temperature"}
   ]},
-{ "hdr": "7E6", "rax": "7EE", "cmd": {"22": "4820"}, "freq": 5, "dbgfilter": { "to": 2024 },
+{ "hdr": "7E6", "rax": "7EE", "cmd": {"22": "4820"}, "freq": 5, "dbgfilter": { "years": [2024] },
   "signals": [
     {"id": "LIGHTNING_GEN_COIL_T_7E6", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Generator coil temperature raw"}
   ]},
